@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aplikasi To-Do List</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>📋 To-Do List Web</h1>
+
+    <!-- Profil -->
+    <div class="profile">
+      <h2 id="userName">Alfid Robfik</h2>
+      <p id="userRole">Front End Developer</p>
+    </div>
+
+    <!-- Waktu -->
+    <div class="time" id="currentTime"></div>
+
+    <!-- Input Tugas -->
+    <textarea id="taskInput" rows="3" placeholder="Tulis tugasmu di sini..."></textarea>
+    <select id="priority">
+      <option value="low">Low Priority</option>
+      <option value="medium">Medium Priority</option>
+      <option value="high">High Priority</option>
+    </select>
+    <button id="addTaskBtn">Tambah Tugas</button>
+
+    <!-- Daftar To-Do -->
+    <div class="todo-list">
+      <h3>📝 To-Do</h3>
+      <div id="todoContainer"></div>
+    </div>
+
+    <!-- Daftar Done -->
+    <div class="done-list">
+      <h3>✅ Done</h3>
+      <div id="doneContainer"></div>
+    </div>
+
+    <button class="delete-all-btn" id="deleteAllBtn">Hapus Semua Tugas</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
